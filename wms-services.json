@@ -39,7 +39,7 @@
       "name": "Reguleringsplanforslag",
       "url": "https://nap.ft.dibk.no/services/wms/reguleringsplanforslag",
       "options": {
-        "layers": "vertikalnivå_2",
+        "layers": "vertikalniva_2",
         "format": "image/png",
         "transparent": true
       }
@@ -57,7 +57,7 @@
       "name": "Kommuneplaner",
       "url": "https://nap.ft.dibk.no/services/wms/kommuneplaner",
       "options": {
-        "layers": "kommuneplaner",
+        "layers": "kommuneplan",
         "format": "image/png",
         "transparent": true
       }
@@ -132,7 +132,7 @@
       "name": "Kvikkleireskred",
       "url": "https://kart.nve.no/enterprise/services/SkredKvikkleire2/MapServer/WMSServer",
       "options": {
-        "layers": "KvikkleireKartlagtomrade,KvikkleireRisiko,KvikkleireFaregrad",
+        "layers": "KvikkleireKartlagtOmrade,KvikkleireRisiko,KvikkleireFaregrad",
         "format": "image/png",
         "transparent": true,
         "maxZoom": 22,
